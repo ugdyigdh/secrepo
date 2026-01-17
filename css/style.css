@@ -1,0 +1,156 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.wrap{
+    margin: -60px 30px 30px 30px;
+    border-radius: 6px;
+    box-shadow: 0 16px 24px 2px rgba(0, 0, 0, 0.14), 0 6px 30px 5px rgba(0, 0, 0, 0.12), 0 8px 10px -5px rgba(0, 0, 0, 0.2);
+    background-color: #ffff;
+    padding: 15px;
+}
+
+section{
+    margin-left: 5%;
+    margin-right: 5%;
+    padding-bottom: 60px;
+}
+
+h2{
+    font-size: 60px;
+    font-weight: 800;
+    text-decoration: none;
+    color: #43B02A;
+    letter-spacing: 2px;
+}
+
+/* header */
+header{
+    height: 600px;
+    background: url("../images/top-header.jpg") center;
+    overflow: hidden;
+}
+
+h1{
+    text-align: center;
+    color: #ffff;
+    font-size: 3em;
+    padding-top: 200px;
+    text-shadow: 1px 1px 3px #fff;
+}
+
+nav{
+    height: 80px;
+    width: 100%;
+    padding: 10px 40px;
+    background-color: #43B02A;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+}
+
+.logo{
+    float: left;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.logo img{
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+
+nav ul{
+    float: right;
+    list-style-type: none;
+}
+
+nav li{
+    display: inline-block;
+    margin-left: 10px;
+}
+
+nav a{
+    color: #fff;
+    text-decoration: none;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+
+/* about */
+.program-inner{
+    height: 380px;
+    overflow-y: scroll;
+}
+.program-inner h3{
+    position: sticky;
+    top: 0;
+    background-color:#fcc068;
+    color: #fff;
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+.program-inner h3:nth-of-type(2n){
+    background-color:#24ad64;
+}
+.program-inner h3:nth-of-type(3n){
+    background-color:#8026c1;
+}
+.align-right{
+    float: right;
+    border-radius: 6px;
+    margin: 0 8px 20px 15px;
+    max-width: 450px;
+    box-shadow: 0 16px 24px 2px rgba(0, 0, 0, 0.14), 0 6px 30px 5px rgba(0, 0, 0, 0.12), 0 8px 10px -5px rgba(0, 0, 0, 0.2);
+}
+.clear{
+    clear: both;
+}
+.items-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.team-card{
+    border-radius: 15px;
+    background-color: #4e4e4e;
+    color: #fff;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    position: relative;
+    min-width: 220px;
+    max-width: 300px;
+}
+.team-card img{
+    position: absolute;
+    top: 25px;
+    right: 20px;
+}
+.circle{
+    position: absolute;
+    top: 25px;
+    left: -10px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
