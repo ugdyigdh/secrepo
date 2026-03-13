@@ -1,0 +1,82 @@
+.phone {
+  position: relative;
+  width: 600px;
+  height: 320px;
+  margin: 50px auto;
+}
+
+.body {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: #fff;
+  border: 4px gray solid;
+  border-radius: 50px;
+  z-index: 1;
+}
+
+.screen {
+  position: absolute;
+  top: 25px;
+  left: 80px;
+  width: 440px;
+  height: 270px;
+  background: black;
+  z-index: 5;
+  border: 2px gray solid;
+  overflow: hidden;
+}
+
+.screen iframe {
+  width: 100%;
+  height: 100%;
+}
+
+.home {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border: 2px gray solid;
+  border-radius: 50%;
+  background: #fff;
+  z-index: 10;
+}
+
+.speaker {
+  position: absolute;
+  top: 50%;
+  right: 35px;
+  transform: translateY(-50%);
+  width: 6px;
+  height: 60px;
+  background: black;
+  border-radius: 10px;
+  z-index: 10;
+  border: 2px gray solid;
+}
+
+.camera {
+  position: absolute;
+  top: 110px;
+  right: 35px;
+  width: 6px;
+  height: 6px;
+  background: black;
+  border-radius: 50%;
+  z-index: 10;
+  border: 2px gray solid;
+}
+
+.sensor {
+  position: absolute;
+  bottom: 155px;
+  right: 14px;
+  width: 8px;
+  height: 8px;
+  background: blue;
+  border-radius: 50%;
+  z-index: 10;
+  border: 2px gray solid;
+}
